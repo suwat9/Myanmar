@@ -1,0 +1,1 @@
+the infos for Myanmar
